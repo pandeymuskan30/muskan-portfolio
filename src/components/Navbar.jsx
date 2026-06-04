@@ -102,11 +102,11 @@ function Navbar() {
 
           <li>
             <a
-              href="#about"
+              href="#experience"
               onClick={() => setMenuOpen(false)}
               className="block hover:text-gray-400 transition duration-300"
             >
-              About
+              Experience
             </a>
           </li>
 
