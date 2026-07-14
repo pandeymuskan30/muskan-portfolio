@@ -39,7 +39,7 @@ function Experience() {
               </p>
 
               <p className="text-gray-400 mt-1 text-sm">
-                6-Month Internship
+                12-Month Internship
               </p>
             </div>
           </div>
