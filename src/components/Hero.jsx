@@ -27,22 +27,22 @@ function Hero() {
 
       {/* Main Heading */}
       <h1
-        className="
-          text-4xl
-          sm:text-5xl
-          md:text-6xl
-          lg:text-7xl
-          font-bold
-          mb-6
-          leading-tight
-          text-white
-        "
-      >
-        Hi, I'm{" "}
-        <span className="text-white">
-          Muskan Pandey
-        </span>
-      </h1>
+  className="
+    text-white!
+    text-4xl
+    sm:text-5xl
+    md:text-6xl
+    lg:text-7xl
+    font-bold
+    mb-6
+    leading-tight
+    text-center
+    wrap-break-word
+  "
+>
+  <span className="text-white!">Hi, I'm</span>{" "}
+  <span className="text-purple-500!">Muskan Pandey</span>
+</h1>
 
 
       {/* Description */}
