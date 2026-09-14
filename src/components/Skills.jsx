@@ -62,13 +62,13 @@ function Skills() {
 
     <section
       id="skills"
-      className="w-full min-h-screen bg-gradient-to-br from-[#0f172a] via-black to-[#1e293b] text-white py-24 px-6 md:px-16"
+      className="w-full min-h-screen bg-linear-to-br from-[#0f172a] via-black to-[#1e293b] text-white py-24 px-6 md:px-16"
     >
 
       {/* Heading */}
 <div className="text-center mb-20 flex flex-col items-center">
         <h2 className="text-5xl md:text-6xl font-bold mb-6">
-          My{" "}
+        
           <span className="text-purple-500">
             Skills
           </span>

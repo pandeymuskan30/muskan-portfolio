@@ -66,11 +66,31 @@ function Achievements() {
               </h4>
 
               <p className="text-gray-400 leading-7 mb-4">
-                Secured 2st Rank in Second Year Computer Science Examination.
+                Secured 2nd Rank in Second Year Computer Science Examination.
               </p>
 
               <a
                 href="https://drive.google.com/file/d/1s6olGXLeYK2HhGTpXbS9KVZMADgI7YND/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300"
+              >
+                View Certificate
+                <FaExternalLinkAlt />
+              </a>
+            </div>
+
+             <div className="bg-black border border-gray-800 rounded-2xl p-5">
+              <h4 className="text-xl font-semibold mb-2">
+                Academic Excellence
+              </h4>
+
+              <p className="text-gray-400 leading-7 mb-4">
+                Secured 2nd Rank in Third Year Computer Science Examination.
+              </p>
+
+              <a
+                href="https://drive.google.com/file/d/1jR99sfkqiE0a9pdn6sKTWSDVwN3Tdu6F/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-purple-400 hover:text-purple-300"
@@ -145,7 +165,7 @@ function Achievements() {
               </h4>
 
               <p className="text-gray-400 leading-7 mb-4">
-                Completed certification in Python .
+                Completed certification in Python
               </p>
 
               <a

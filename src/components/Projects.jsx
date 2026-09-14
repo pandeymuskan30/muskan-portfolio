@@ -31,9 +31,9 @@ function Projects() {
       id="projects"
       className="bg-gray-950 text-white py-20 px-6 md:px-12"
     >
-      <h2 className="text-4xl md:text-10xl font-bold text-center mb-20">
-        Projects
-      </h2>
+     <h2 className="text-purple-500! text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-center mb-20 leading-tight">
+  Projects
+</h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
         {projects.map((project, index) => (
